@@ -62,7 +62,6 @@ Our directory structure looks like this:
 ├── output                       <- Experiment log and checkpoints will be saved here once you train a model
 ├── envs                         <- Conda environment
 ├── pretrained_models            <- Pretrained model checkpoints
-│   ├── contrastive_pretrained.ckpt        <- Contrastively pretrained model on all three datasets 
 │   ├── hcp_sex_classification.ckpt        <- Model trained for the sex classification task on HCP dataset 
 │   ├── split_hcp.txt                      <- Data split for the trained HCP model 
 ├── project                 
@@ -396,7 +395,7 @@ The resulting data structure is as follows:
 
 ## 8. Pretrained model checkpoints
 We provide some pretrained model checkpoints under the pretrained_models directory.
-* contrastive_pretrained.ckpt contains a contrastively pre-trained model using all three datasets: HCP, ABCD, and UKB.
+* contrastive_pretrained.ckpt (contrastively pre-trained on HCP, ABCD, and UKB) has been removed and is not currently available.
 * hcp_sex_classification.ckpt contains the model trained from scratch for the sex classification task on the HCP dataset.
 * split_hcp.txt contains the train, validation, test split used for training the hcp_sex_classification.ckpt model.
 * To fine-tune the provided models for another task, use the load_model_path argument on main.py
